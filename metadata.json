@@ -1,0 +1,7 @@
+{
+  "name": "Simplism AI Fashion",
+  "description": "A minimalist black-and-white AI-powered fashion design platform for style modification, fabric generation, and model posing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
